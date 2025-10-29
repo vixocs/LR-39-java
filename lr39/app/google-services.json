@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "143358532001",
+    "firebase_url": "https://rpmy-97cb3-default-rtdb.firebaseio.com",
+    "project_id": "rpmy-97cb3",
+    "storage_bucket": "rpmy-97cb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143358532001:android:b5a169fcbd9bc942be93e0",
+        "android_client_info": {
+          "package_name": "com.example.appwithfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9wHDZoYUHk4sJiqfhnEMEG1GDhC9nSiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
